@@ -1,3 +1,0 @@
-I could write a lengthy article on the merit system so far in India but here is the gist of it.
-
-Buddha and Ashoka built and ran civilizations on a boring philosophy of purity of mind and meditation. The general category meritists with their stupid math, addictive newsfeed and brain rotting algorithmic feed are claiming that the're more superior because they mugged up some equations. We'll see what sort civilization they'll build.
